@@ -1,0 +1,24 @@
+﻿<resources>
+    <string name="app_name">Грелка для рук</string>
+    <string name="subtitle">Нагружает процессор, чтобы телефон мягко согрелся</string>
+    <string name="status_on">Статус: работает 🔥</string>
+    <string name="status_off">Статус: выключено</string>
+    <string name="action_start">Включить обогрев</string>
+    <string name="action_stop">Выключить</string>
+    <string name="keep_screen_on">Экран: не гаснуть (вкл.)</string>
+    <string name="keep_screen_off">Экран: не гаснуть (выкл.)</string>
+    <string name="level_label">Уровень нагрева</string>
+    <string name="level_low">Низкий (бережно к батарее)</string>
+    <string name="level_medium">Средний</string>
+    <string name="level_high">Высокий (быстрее садит батарею)</string>
+    <string name="battery_temp">Температура батареи: %.1f °C</string>
+    <string name="battery_temp_placeholder">Температура батареи: —</string>
+    <string name="battery_level">Заряд батареи: %d%%</string>
+    <string name="battery_level_placeholder">Заряд батареи: —</string>
+    <string name="warning">Внимание: нагрев ускоряет разряд батареи и износ аккумулятора. Не оставляйте телефон под одеялом/на мягкой поверхности и не используйте при перегреве. Если устройству горячо — выключите.</string>
+    <string name="notif_permission_needed">Нужно разрешение на уведомления, чтобы сервис работал надёжно.</string>
+    <string name="notif_channel_name">Обогрев</string>
+    <string name="notif_channel_desc">Показывает, что режим обогрева активен</string>
+    <string name="notif_title">Грелка для рук работает</string>
+    <string name="notif_text">Уровень: %s</string>
+</resources>
