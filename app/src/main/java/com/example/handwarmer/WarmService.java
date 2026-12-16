@@ -1,4 +1,4 @@
-﻿package com.example.handwarmer;
+package com.example.handwarmer;
 
 import android.app.Notification;
 import android.app.NotificationChannel;

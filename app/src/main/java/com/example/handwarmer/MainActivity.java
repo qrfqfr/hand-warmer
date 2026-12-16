@@ -1,4 +1,4 @@
-﻿package com.example.handwarmer;
+package com.example.handwarmer;
 
 import android.Manifest;
 import android.content.BroadcastReceiver;
